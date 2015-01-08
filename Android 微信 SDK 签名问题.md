@@ -36,3 +36,5 @@ cordova run android --release --device
 应用部署完成后, 需要在设备上安装下面的这个 apk, https://github.com/mobileresearch/weibo_android_sdk/blob/master/app_signatures.apk?raw=true
 
 安装完成后执行, 输入自己应用的包名, 就可以获得一串签名了. 小心仔细地把签名填写到微信平台 Android 下的相关位置并提交.
+
+到这里, 应该就没有大问题了, wishes~
