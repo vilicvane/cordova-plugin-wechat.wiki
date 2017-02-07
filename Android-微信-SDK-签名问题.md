@@ -19,10 +19,10 @@ keytool -genkey -alias [别名] -keyalg RSA -validity 20000 -keystore [文件名
 现在打开 `platforms/android/` 目录, 新建一个文件 `ant.properties`, 里面写上
 
 ```
-key.store=[到 keystore 文件的路径]
-key.alias=[keystore 的别名]
-key.store.password=[keystore 的密码]
-key.alias.password=[keystore 别名对应的密码]
+storeFile=[到 keystore 文件的路径]
+keyAlias=[keystore 的别名]
+storePassword=[keystore 的密码]
+keyPassword=[keystore 别名对应的密码]
 ```
 
 到这里, 准备工作就基本就绪了. 执行下面的命令在设备上部署应用:
